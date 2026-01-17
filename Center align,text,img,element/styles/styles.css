@@ -1,0 +1,158 @@
+/* 1. Center align text */
+        .center{
+            border:4px solid black;
+            text-align: center;
+        }
+        /* 2. Center align element: */
+        .center-element{
+            border:4px solid aqua;
+            width:300px;
+            margin:auto;
+
+        }
+        /* 3. Center an image: */
+        .img{
+            display:block;
+            margin:0 auto;
+        }
+     /* <!-- Centering text using CSS positioning poperty --> */
+     .text-container{
+        position:relative;
+        width:300px;
+        height:200px;
+        border:4px solid purple;
+     }
+    .text-container .text{
+        position:absolute;
+        top:50%;
+        transform:translateY(-50%)
+     }
+     /* For both horizontal & vertical center: */
+     .text-container2{
+        position:relative;
+        width:300px;
+        height:200px;
+        border:4px solid purple;
+     }
+     .text2{
+        margin:0;
+        position:absolute;
+        top:50%;
+        left:50%;
+        transform:translate(-50%, -50%);
+
+     }
+     /* Centering an image using CSS positioning: */
+     .img-container{
+        width: 300px;
+        height: 200px;
+        border:4px solid blue;
+        position:relative;
+     }
+    .img-container .img{
+        margin:0;
+        position:absolute;
+        top:50%;
+        transform:translateY(-50%);
+
+     }
+      /* Centering both vertical and horizontal an image using CSS positioning: */
+     .img-container2{
+        width: 300px;
+        height: 200px;
+        border:4px solid blue;
+        position:relative;
+     }
+         .img-container2 .img2{
+        margin:0;
+        position:absolute;
+        top:50%;
+        left:50%;
+        transform:translate(-50%, -50%);
+
+     }
+
+     /* 2. Centering Element with Flexbox: */
+
+     /* Centering vertically text with flexbox */
+     .center-text{
+        border:4px solid burlywood;
+        width:300px;
+        height:200px;
+        display:flex;
+        align-items: center;
+     }
+          /* Centering vertically img with flexbox */
+          #center-img{
+            border:4px solid burlywood;
+            width:300px;
+            height: 200px;
+            display:flex;
+            align-items:center;
+          }
+          /* Center text both vertically & horizontally with flex box: */
+          .center-text2{
+            border:4px solid rgb(159, 93, 7);
+            width:300px;
+            height: 200px;
+            display:flex;
+            align-items:center;
+            justify-content: center;
+          }
+          /* Center img both vertically & horizontally with flex box: */
+            .center-img2{
+            border:4px solid rgb(155, 91, 7);
+            width:300px;
+            height: 200px;
+            display:flex;
+            align-items:center;
+            justify-content: center;
+          }
+          /* Part -3: Centering any standalone text / image / element in horizontally + vertically centering relative to view height & view width: */
+
+          /* 1. Centering a text:with view height, and view width*/
+          .text3-container{
+            border:2px solid red;
+            width:500px;
+            height:300px;
+            position:relative;
+
+          }
+          .center-text3{
+            margin:0;
+            position:absolute;
+            top:50%;
+            left:50%;
+            transform:translate(-50%, -50% );
+            text-align: center;
+          }
+              
+
+           /* <!-- 2. Centering an image:view height,view width--> */
+          .img3-container{
+            border:2px solid red;
+            width:500px;
+            height:300px;
+            position:relative;
+          }
+          .img3{
+            margin:o;
+            position:absolute;
+            top: 50%;
+            left:50%;
+            transform:translate(-50%, -50% );
+          }
+           /* < 3. Centering an element:view height and view width --> */
+           .content-container{
+            border:4px solid red;
+            width:500px;
+            height:300px;
+            position:relative;
+           }
+           .content{
+            margin:0;
+            position:absolute;
+            top:50%;
+            left:50%;
+            transform:translate(-50%, -50% );
+           }
